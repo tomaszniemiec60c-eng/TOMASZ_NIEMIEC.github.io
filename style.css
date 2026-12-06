@@ -37,6 +37,24 @@ body {
   padding: 40px;
 }
 
+/* TABLET */
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 25px;
+  }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 15px;
+  }
+}
+
 
 .project-card,
 .project-card:link,
@@ -66,7 +84,7 @@ body {
 /* STRONA PROJEKTU */
 .project-page {
   padding: 40px;
-  max-width: 900px;
+  max-width: 1000px;
 }
 
 .project-page img {
@@ -122,7 +140,7 @@ html {
 
 
 .project-page {
-  max-width: 900px;   /* szerokość kolumny */
+  max-width: 1000px;   /* szerokość kolumny */
   margin: 100px auto; /* auto = środek strony */
   padding: 0 20px;    /* odstęp na telefonie */
   text-align: left;   /* tekst NIE na środku */
