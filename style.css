@@ -53,11 +53,16 @@ body {
   }
 
   .topbar {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-    padding: 20px 15px;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 15px;
+}
   }
+  .topbar {
+    .topbar a {
+  font-size: 14px;
+}
 
   .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
