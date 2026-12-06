@@ -37,13 +37,6 @@ body {
   padding: 40px;
 }
 
-/* TABLET */
-@media (max-width: 900px) {
-  .projects-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-    padding: 25px;
-  }
 }
 
 /* TELEFON */
@@ -58,10 +51,6 @@ body {
   align-items: center;
   padding: 20px 15px;
 }
-  }
-  .topbar {
-    .topbar a {
-  font-size: 14px;
 }
 
   .projects-grid {
