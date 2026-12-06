@@ -96,7 +96,7 @@ body {
 /* STRONA PROJEKTU */
 .project-page {
   padding: 40px;
-  max-width: 1000px;
+  max-width: 900px;
 }
 
 .project-page img {
@@ -152,7 +152,7 @@ html {
 
 
 .project-page {
-  max-width: 1000px;   /* szerokość kolumny */
+  max-width: 900px;   /* szerokość kolumny */
   margin: 100px auto; /* auto = środek strony */
   padding: 0 20px;    /* odstęp na telefonie */
   text-align: left;   /* tekst NIE na środku */
