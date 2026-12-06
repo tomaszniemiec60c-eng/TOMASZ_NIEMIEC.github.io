@@ -37,16 +37,6 @@ body {
   padding: 40px;
 }
 
-}
-
-/* TELEFON */
-@media (max-width: 600px) {
-  body {
-    font-size: 14px;
-  }
-}
-  }
-}
 
 .project-card,
 .project-card:link,
