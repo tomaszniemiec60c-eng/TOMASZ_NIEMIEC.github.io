@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>TOMASZ NIEMIEC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="name"><a href="index.html">PROJECTS</a></div>
+  <nav>
+    <a href="contact.html">about me</a>
+  </nav>
+</header>
+
+<section class="project-page">
+  <h1>SIEKIERKI</h1>
+  <P>concept 2025 | Single family house in Siekierki, Warsaw</p>
+  <p>Adaptive reuse of a vernacular remnant. Project of a new single family house integrated with old, existing structure.</p>
+
+  <img src="images/project4-10.webp">
+  <img src="images/project4-1.webp">
+
+<div class="comparison">
+
+  
+  <img
+    src="images/pzt.webp"
+    alt="test"
+    class="comparison-base"
+  >
+
+  <!-- Grafika odsłaniana suwakiem -->
+  <div class="comparison-overlay">
+    <img
+      src="images/analiza.webp"
+      alt="Druga wersja projektu"
+    >
+  </div>
+
+  <!-- Suwak -->
+  <input
+    type="range"
+    min="0"
+    max="100"
+    value="50"
+    aria-label="Przesuń suwak, aby porównać grafiki"
+    class="comparison-slider"
+  >
+
+  <!-- Widoczna linia i uchwyt -->
+  <div class="comparison-line">
+  </div>
+
+</div>
+  <img src="images/project4-7.jpg">
+  <img src="images/project4-5.webp">
+  <img src="images/project4-9.webp">
+<footer class="footer">
+  <div class="footer-left">
+    © 2026 TOMASZ NIEMIEC
+  </div>
+
+  <div class="footer-right">
+    <a href="#top" class="back-to-top">↑ back to top</a>
+  </div>
+</footer>
+
+</section>
+
+<script>
+document.querySelectorAll('.comparison').forEach(function(box) {
+
+  const slider = box.querySelector('.comparison-slider');
+  const overlay = box.querySelector('.comparison-overlay');
+  const line = box.querySelector('.comparison-line');
+
+  function updateComparison() {
+    const value = Number(slider.value);
+
+    overlay.style.clipPath =
+      'inset(0 ' + (100 - value) + '% 0 0)';
+
+    line.style.left = value + '%';
+  }
+
+  slider.addEventListener('input', updateComparison);
+
+  // Ustawienie początkowe
+  updateComparison();
+
+});
+</script>
+
+</body>
+</html>
