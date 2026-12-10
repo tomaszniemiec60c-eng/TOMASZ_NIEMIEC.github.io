@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>TOMASZ NIEMIEC</title>
+  <link rel="stylesheet" href="E:/WAPW jednolite magisterskie/PORTFOLIO/site/port1/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="name"><a href="index.html">PROEGETTI</a></div>
+  <nav>
+    <a href="contact.html">chi sono</a>
+  </nav>
+</header>
+
+<section class="project-page">
+  <h1>SIEKIERKI</h1>
+  <P>concetto 2025 | abitazione unifamiliare</p>
+  <p>Riqualificazione adattiva di un rudere. Progetto di una nuova casa unifamiliare integrata con la vecchia struttura preesistente.</p>
+
+  <img src="E:/WAPW jednolite magisterskie/PORTFOLIO/site/port1/images/project4-1.jpg">
+
+<div class="comparison">
+
+  
+  <img
+    src="E:/WAPW jednolite magisterskie/PORTFOLIO/site/port1/images/pzt.webp"
+    alt="test"
+    class="comparison-base"
+  >
+
+  <!-- Grafika odsłaniana suwakiem -->
+  <div class="comparison-overlay">
+    <img
+      src="E:/WAPW jednolite magisterskie/PORTFOLIO/site/port1/images/analiza.webp"
+      alt="Druga wersja projektu"
+    >
+  </div>
+
+  <!-- Suwak -->
+  <input
+    type="range"
+    min="0"
+    max="100"
+    value="50"
+    aria-label="Przesuń suwak, aby porównać grafiki"
+    class="comparison-slider"
+  >
+
+  <!-- Widoczna linia i uchwyt -->
+  <div class="comparison-line">
+  </div>
+
+</div>
+  <img src="E:/WAPW jednolite magisterskie/PORTFOLIO/site/port1/images/project4-7.jpg">
+  <img src="E:/WAPW jednolite magisterskie/PORTFOLIO/site/port1/images/project4-5.webp">
+
+<footer class="footer">
+  <div class="footer-left">
+    © 2026 TOMASZ NIEMIEC
+  </div>
+
+  <div class="footer-right">
+    <a href="#top" class="back-to-top">↑ torna su</a>
+  </div>
+</footer>
+
+</section>
+
+<script>
+document.querySelectorAll('.comparison').forEach(function(box) {
+
+  const slider = box.querySelector('.comparison-slider');
+  const overlay = box.querySelector('.comparison-overlay');
+  const line = box.querySelector('.comparison-line');
+
+  function updateComparison() {
+    const value = Number(slider.value);
+
+    overlay.style.clipPath =
+      'inset(0 ' + (100 - value) + '% 0 0)';
+
+    line.style.left = value + '%';
+  }
+
+  slider.addEventListener('input', updateComparison);
+
+  // Ustawienie początkowe
+  updateComparison();
+
+});
+</script>
+
+</body>
+</html>
